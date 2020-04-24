@@ -6,3 +6,4 @@ The Tech news tab displays the top technology story's(The images when clicked le
 The International tab displays the top International stories(The images when clicked lead to the full stories)
 All tabs will update daily on the newest top stories regarding to there are(eg COVid-19, Irish news, etc)
 
+https://github.com/KevinMaloney86/MobileNewsApp/blob/master/mobile1.PNG
