@@ -8,3 +8,4 @@ All tabs will update daily on the newest top stories regarding to there are(eg C
 
 https://github.com/KevinMaloney86/MobileNewsApp/blob/master/mobile1.PNG
 https://github.com/KevinMaloney86/MobileNewsApp/blob/master/mobile2.PNG
+https://github.com/KevinMaloney86/MobileNewsApp/blob/master/mobile3.PNG
