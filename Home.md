@@ -7,3 +7,4 @@ The International tab displays the top International stories(The images when cli
 All tabs will update daily on the newest top stories regarding to there are(eg COVid-19, Irish news, etc)
 
 https://github.com/KevinMaloney86/MobileNewsApp/blob/master/mobile1.PNG
+https://github.com/KevinMaloney86/MobileNewsApp/blob/master/mobile2.PNG
